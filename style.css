@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e3adad;
+  text-align: center;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.column {
+  background: #ddd;
+  padding: 10px;
+  width: 200px;
+  min-height: 300px;
+  border-radius: 8px;
+}
+
+.card {
+  background: rgb(100, 100, 186);
+  color: white;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  cursor: grab;
+}
+
+.card:active {
+  cursor: grabbing;
+}
+
+input, button {
+  padding: 8px;
+  margin-top: 10px;
+}
+
+.search-box {
+  width: 90%;
+  padding: 6px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}

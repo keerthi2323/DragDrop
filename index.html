@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Drag & Drop Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Drag and Drop Board</h1>
+
+<div class="board">
+  <div class="column" data-column id="todoColumn">
+    <h2>To Do</h2>
+
+    <input type="text" id="searchTodo" placeholder="Search task..." class="search-box">
+
+    <div class="card" draggable="true">Sleep</div>
+    <div class="card" draggable="true">Dance</div>
+    <div class="card" draggable="true">Eat</div>
+  </div>
+
+  <div class="column" data-column>
+    <h2>Pending</h2>
+  </div>
+
+  <div class="column" data-column>
+    <h2>In Progress</h2>
+  </div>
+
+  <div class="column" data-column>
+    <h2>Done</h2>
+  </div>
+</div>
+
+<h2>Add Task</h2>
+<input type="text" id="taskInput" placeholder="Enter task">
+<button id="addTaskBtn" style="display:none;">Add</button>
+
+<script src="script.js"></script>
+</body>
+</html>
